@@ -1,0 +1,7 @@
+[window]
+opacity= 0.8
+  # ... other window settings
+
+[terminal.shell]
+program= "/usr/bin/fish"
+  # ... other shell settings
